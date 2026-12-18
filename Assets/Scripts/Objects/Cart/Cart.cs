@@ -60,6 +60,5 @@ public class Cart : MonoBehaviour, IInteractable
     void Update()
     {
         TakeDamage(damageAmount * Time.deltaTime / damageInterval);
-        Debug.Log($"Здоровье тележки {currentDurability}");
     }
 }
